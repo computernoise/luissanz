@@ -112,6 +112,7 @@ nav a:hover {
 }
 
 h1 {
+  font-family: "Space Grotesk", sans-serif;
   font-size: clamp(30px, 3.8vw, 44px);
   line-height: 1.08;
   letter-spacing: -.035em;
@@ -162,6 +163,10 @@ p {
   margin: 0 0 18px;
   max-width: 760px;
   font-size: var(--description-size);
+}
+
+.project-description {
+  font-size: 13px;
 }
 
 .muted,
