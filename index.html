@@ -176,12 +176,6 @@
       margin: 22px 0 32px;
     }
 
-    #name-title span {
-      display: inline-block;
-      width: 5.5em;
-      white-space: nowrap;
-    }
-
     .subtitle {
       font-size: clamp(15px, 1.5vw, 17px);
       line-height: 1.4;
@@ -813,7 +807,7 @@
     <section class="hero" id="bio">
       <div class="wrap">
         <div class="eyebrow">Artist / Researcher / Musician</div>
-        <h1 id="name-title" aria-label="Luis Sanz" tabindex="0"><span aria-hidden="true">luis sanz</span></h1>
+        <h1 id="name-title">Luis Sanz</h1>
         <p class="subtitle">
           Luis Sanz is a Zürich-based multidisciplinary artist, researcher, and musician working across
           computer music, experimental sonics, live coding, and audiovisual performance. His practice
@@ -1344,38 +1338,6 @@
       </div>
     </div>
   </footer>
-  <script>
-    const title = document.querySelector("#name-title");
-    const nameTitle = title.querySelector("span");
-    const name = nameTitle.textContent;
-    let scrambleTimer;
-
-    const startScramble = () => {
-      if (scrambleTimer) return;
-
-      const interval = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 90 : 50;
-      scrambleTimer = setInterval(() => {
-        nameTitle.textContent = [...name].map(character =>
-          character === " " ? character : Math.random() < 0.5 ? "0" : "1"
-        ).join("");
-      }, interval);
-    };
-
-    const stopScramble = () => {
-      clearInterval(scrambleTimer);
-      scrambleTimer = null;
-      nameTitle.textContent = name;
-    };
-
-    title.addEventListener("pointerenter", startScramble);
-    title.addEventListener("pointerleave", () => {
-      if (document.activeElement !== title) stopScramble();
-    });
-    title.addEventListener("focus", startScramble);
-    title.addEventListener("blur", () => {
-      if (!title.matches(":hover")) stopScramble();
-    });
-  </script>
 </body>
 
 </html>
