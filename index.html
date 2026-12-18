@@ -269,13 +269,14 @@
       grid-column: 2 / 3;
     }
 
+    #projects .section-label,
     #research .section-label {
-      font-size: 10px;
+      font-size: 12px;
     }
 
     #research p,
     #research .note {
-      font-size: 13px;
+      font-size: clamp(15px, 1.5vw, 17px);
     }
 
     #research .lead {
@@ -562,24 +563,28 @@
 
     .project-row h3 {
       margin: 0;
-      font-size: 15px;
+      font-size: clamp(17px, 1.7vw, 19px);
     }
 
     .project-row p {
       color: var(--muted);
-      font-size: 13px;
+      font-size: clamp(15px, 1.5vw, 17px);
       margin: 0;
     }
 
     .project-year {
       color: var(--muted);
-      font-size: 11px;
+      font-size: 13px;
       text-align: right;
     }
 
     .text-item {
       padding: 22px 0;
       border-bottom: 1px solid var(--line);
+    }
+
+    #research .text-item h3 {
+      font-size: clamp(17px, 1.7vw, 19px);
     }
 
     .record-item {
@@ -617,10 +622,10 @@
       text-decoration: none;
     }
 
-    .text-item p {
+    #research .text-item p {
       color: var(--muted);
       margin: 0;
-      font-size: var(--description-size);
+      font-size: clamp(15px, 1.5vw, 17px);
     }
 
     footer {
