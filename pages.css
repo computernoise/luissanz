@@ -166,7 +166,7 @@ p {
 }
 
 .project-description {
-  font-size: 13px;
+  font-size: clamp(15px, 1.5vw, 17px);
 }
 
 .muted,
