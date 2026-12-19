@@ -1,7 +1,26 @@
 @font-face {
-  font-family: "Space Grotesk";
-  src: url("fonts/SpaceGrotesk[wght].ttf") format("truetype");
-  font-weight: 300 700;
+  font-family: "3270 Nerd Font";
+  src: url("fonts/3270NerdFontPropo-Condensed.ttf") format("truetype");
+  font-weight: 400;
+  font-stretch: 75%;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "3270 Nerd Font";
+  src: url("fonts/3270NerdFontPropo-SemiCondensed.ttf") format("truetype");
+  font-weight: 400;
+  font-stretch: 87.5%;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "3270 Nerd Font";
+  src: url("fonts/3270NerdFontPropo-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-stretch: 100%;
   font-style: normal;
   font-display: swap;
 }
@@ -29,7 +48,8 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 300 14px/1.5 "Space Grotesk", sans-serif;
+  font: 400 14px/1.5 "3270 Nerd Font", sans-serif;
+  font-stretch: 87.5%;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -68,6 +88,7 @@ header {
 
 .brand {
   font-size: 11px;
+  font-stretch: 75%;
   font-weight: 300;
   letter-spacing: .11em;
   text-transform: uppercase;
@@ -83,6 +104,7 @@ nav {
 
 nav a {
   font-size: 11px;
+  font-stretch: 75%;
   text-transform: uppercase;
   letter-spacing: .08em;
   text-decoration: none;
@@ -102,6 +124,7 @@ nav a:hover {
 .section-label {
   color: var(--muted);
   font-size: 10px;
+  font-stretch: 75%;
   text-transform: uppercase;
   letter-spacing: .13em;
 }
@@ -112,7 +135,8 @@ nav a:hover {
 }
 
 h1 {
-  font-family: "Space Grotesk", sans-serif;
+  font-family: "3270 Nerd Font", sans-serif;
+  font-stretch: 100%;
   font-size: clamp(30px, 3.8vw, 44px);
   line-height: 1.08;
   letter-spacing: -.035em;
@@ -144,6 +168,7 @@ h1 {
 }
 
 h2 {
+  font-stretch: 100%;
   font-size: clamp(17px, 1.7vw, 19px);
   line-height: 1.2;
   letter-spacing: -.025em;
@@ -152,6 +177,7 @@ h2 {
 }
 
 h3 {
+  font-stretch: 100%;
   font-size: 15px;
   line-height: 1.4;
   letter-spacing: -.01em;
@@ -192,6 +218,7 @@ p {
 .event-type,
 .event-link {
   font-size: 10px;
+  font-stretch: 75%;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
@@ -215,6 +242,7 @@ p {
 .archive-date {
   color: var(--muted);
   font-size: 11px;
+  font-stretch: 75%;
 }
 
 .archive-row p {
@@ -270,6 +298,7 @@ footer {
   text-transform: uppercase;
   letter-spacing: .1em;
   font-size: 10px;
+  font-stretch: 75%;
 }
 
 .footer-columns p {
