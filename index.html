@@ -7,6 +7,7 @@
   <meta name="description"
     content="Luis Sanz is a Zürich-based multidisciplinary artist, researcher, and musician working across computer music, experimental sonics, live coding, and audiovisual performance.">
   <title>Luis Sanz — Artist, Researcher, Musician</title>
+  <link rel="stylesheet" href="cursor.css">
   <style>
     @font-face {
       font-family: "3270 Nerd Font";
@@ -65,35 +66,6 @@
       font-stretch: 87.5%;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
-    }
-
-    .custom-cursor {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      z-index: 1000;
-      width: 20px;
-      height: 20px;
-      border: 1px solid #000;
-      border-radius: 50%;
-      pointer-events: none;
-      transform: translate(-50%, -50%);
-    }
-
-    .custom-cursor.is-link {
-      border-color: #fff;
-    }
-
-    @media (hover: hover) and (pointer: fine) {
-      body,
-      body * {
-        cursor: none !important;
-      }
-
-      .custom-cursor {
-        display: block;
-      }
     }
 
     a {
@@ -806,7 +778,6 @@
 </head>
 
 <body>
-  <div class="custom-cursor" aria-hidden="true"></div>
   <header>
     <div class="wrap topbar">
       <a class="brand" href="#top">Luis Sanz</a>
@@ -1406,25 +1377,7 @@
       </div>
     </div>
   </footer>
-  <script>
-    const customCursor = document.querySelector(".custom-cursor");
-
-    document.addEventListener("pointermove", (event) => {
-      if (event.pointerType === "touch") return;
-
-      customCursor.style.left = `${event.clientX}px`;
-      customCursor.style.top = `${event.clientY}px`;
-      customCursor.classList.toggle("is-link", event.target instanceof Element && Boolean(event.target.closest("a")));
-    });
-
-    document.addEventListener("pointerleave", () => {
-      customCursor.style.display = "none";
-    });
-
-    document.addEventListener("pointerenter", () => {
-      customCursor.style.display = "";
-    });
-  </script>
+  <script src="cursor.js"></script>
 </body>
 
 </html>
