@@ -16,6 +16,22 @@
   border-color: #fff;
 }
 
+.custom-cursor::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  background: #000;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+}
+
+.custom-cursor.is-link::after {
+  opacity: 1;
+}
+
 .custom-cursor.is-hidden {
   visibility: hidden;
 }
