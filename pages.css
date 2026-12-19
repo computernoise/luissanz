@@ -208,10 +208,6 @@ p {
   font-size: var(--description-size);
 }
 
-.project-description {
-  font-size: clamp(15px, 1.5vw, 17px);
-}
-
 .muted,
 .event-date,
 .event-venue {
