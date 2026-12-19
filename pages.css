@@ -215,6 +215,10 @@ p {
   font-size: var(--description-size);
 }
 
+.release-row {
+  grid-template-columns: 76px 105px minmax(150px, 1fr) minmax(150px, 1fr) 24px;
+}
+
 .event-type,
 .event-link {
   font-size: 10px;
@@ -229,6 +233,7 @@ p {
 
 .event-link {
   color: var(--accent);
+  text-decoration: none;
 }
 
 .archive-row {
@@ -284,6 +289,15 @@ p {
   border-top: 1px solid var(--line);
 }
 
+.tour-entry h2,
+.tour-entry h3 {
+  font-stretch: inherit;
+  font-size: var(--description-size);
+  line-height: 1.5;
+  letter-spacing: normal;
+  font-weight: 400;
+}
+
 .tour-entry h2 {
   margin-bottom: 12px;
 }
@@ -301,19 +315,19 @@ p {
   gap: 14px;
   padding: 9px 0;
   border-bottom: 1px solid var(--line);
-  font-size: 13px;
+  font-size: var(--description-size);
 }
 
 .tour-dates time {
   color: var(--muted);
-  font-size: 11px;
-  font-stretch: 75%;
+  font-size: inherit;
+  font-stretch: inherit;
   white-space: nowrap;
 }
 
 .tour-cancelled {
   color: var(--muted);
-  font-size: 11px;
+  font-size: inherit;
 }
 
 footer {
