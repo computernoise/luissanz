@@ -185,6 +185,23 @@ h3 {
   font-weight: 300;
 }
 
+h1,
+h2,
+h3 {
+  font-style: normal;
+}
+
+strong,
+b {
+  font-style: normal;
+  font-weight: 700;
+}
+
+em,
+i {
+  font-style: italic;
+}
+
 p {
   margin: 0 0 18px;
   max-width: 760px;
@@ -291,7 +308,8 @@ p {
   font-size: var(--description-size);
   line-height: 1.5;
   letter-spacing: normal;
-  font-weight: 400;
+  font-weight: 300;
+  font-style: normal;
 }
 
 .tour-entry h2 {
