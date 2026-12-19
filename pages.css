@@ -278,6 +278,44 @@ p {
   margin: 0;
 }
 
+.tour-entry + .tour-entry {
+  margin-top: 54px;
+  padding-top: 34px;
+  border-top: 1px solid var(--line);
+}
+
+.tour-entry h2 {
+  margin-bottom: 12px;
+}
+
+.tour-dates {
+  margin: 18px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.tour-dates li {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 14px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.tour-dates time {
+  color: var(--muted);
+  font-size: 11px;
+  font-stretch: 75%;
+  white-space: nowrap;
+}
+
+.tour-cancelled {
+  color: var(--muted);
+  font-size: 11px;
+}
+
 footer {
   padding: 34px 0 44px;
   font-size: 11px;
@@ -355,6 +393,11 @@ footer {
   .member {
     grid-template-columns: 1fr;
     gap: 7px;
+  }
+
+  .tour-dates li {
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 12px;
   }
 
   .footer-columns {
