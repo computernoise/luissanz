@@ -165,7 +165,6 @@ h1 {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid var(--line);
 }
 
 .section-grid {
