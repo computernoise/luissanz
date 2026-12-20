@@ -26,7 +26,7 @@
 }
 
 :root {
-  --bg: #f9f9f9;
+  --bg: #fff;
   --ink: #1c1c1a;
   --muted: #6c6b65;
   --line: #d9d7cf;
@@ -73,7 +73,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(249, 249, 249, .94);
+  background: rgba(255, 255, 255, .94);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
@@ -155,6 +155,17 @@ h1 {
 .section {
   padding: 76px 0;
   border-bottom: 1px solid var(--line);
+}
+
+.project-visual {
+  padding: clamp(32px, 5vw, 64px) 0;
+}
+
+.project-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
 }
 
 .section-grid {
