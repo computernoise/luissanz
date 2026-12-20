@@ -161,6 +161,10 @@ h1 {
   padding: clamp(32px, 5vw, 64px) 0;
 }
 
+.project-image-hero {
+  border-bottom: 0;
+}
+
 .project-image {
   display: block;
   width: 100%;
